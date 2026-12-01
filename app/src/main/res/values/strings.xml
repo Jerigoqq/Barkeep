@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">BARKEEP AI</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="scanner_disclaimer">Estimates are approximate and depend on lighting, bottle shape, glass transparency, and camera angle.</string>
+    <string name="scanner_sample_notice">Sample AI estimate active — enable Firebase AI Logic for live Gemini Vision recognition. Adjust any value manually below.</string>
+    <string name="cd_bottle_preview">Bottle preview</string>
+    <string name="cd_bar_hero">Luxury bar back-shelf display</string>
+    <string name="cd_scanner_guide">Bottle scanning setup guide</string>
+</resources>

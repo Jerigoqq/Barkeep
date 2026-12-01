@@ -1,0 +1,6 @@
+{
+  "name": "BARKEEP AI",
+  "description": "AI-powered bar inventory management app with bottle scanning, liquid level estimation, stock tracking, and consumption analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
